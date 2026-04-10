@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+/* Custom Cropper Styles for 8 Blue Handles */
+.custom-cropper .ReactCrop__drag-handle {
+  width: 16px !important;
+  height: 16px !important;
+  background-color: #2563eb !important; /* Blue-600 */
+  border: 2.5px solid white !important;
+  border-radius: 50% !important;
+  opacity: 1 !important;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.5) !important;
+  z-index: 10 !important;
+}
+
+.custom-cropper .ReactCrop__drag-handle::after {
+  display: none !important;
+}
+
+/* Ensure all 8 handles are visible and positioned correctly */
+.custom-cropper .ord-nw { top: -8px !important; left: -8px !important; cursor: nwse-resize !important; }
+.custom-cropper .ord-n { top: -8px !important; left: 50% !important; transform: translateX(-50%) !important; cursor: ns-resize !important; display: block !important; }
+.custom-cropper .ord-ne { top: -8px !important; right: -8px !important; cursor: nesw-resize !important; }
+.custom-cropper .ord-e { top: 50% !important; right: -8px !important; transform: translateY(-50%) !important; cursor: ew-resize !important; display: block !important; }
+.custom-cropper .ord-se { bottom: -8px !important; right: -8px !important; cursor: nwse-resize !important; }
+.custom-cropper .ord-s { bottom: -8px !important; left: 50% !important; transform: translateX(-50%) !important; cursor: ns-resize !important; display: block !important; }
+.custom-cropper .ord-sw { bottom: -8px !important; left: -8px !important; cursor: nesw-resize !important; }
+.custom-cropper .ord-w { top: 50% !important; left: -8px !important; transform: translateY(-50%) !important; cursor: ew-resize !important; display: block !important; }
+
+.custom-cropper .ReactCrop__crop-selection {
+  border: 1.5px dashed rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 0 0 9999em rgba(0, 0, 0, 0.75) !important;
+}
+
+.custom-cropper .ReactCrop__rule-of-thirds-vt::before,
+.custom-cropper .ReactCrop__rule-of-thirds-vt::after,
+.custom-cropper .ReactCrop__rule-of-thirds-hz::before,
+.custom-cropper .ReactCrop__rule-of-thirds-hz::after {
+  background-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(212, 168, 67, 0.2);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 168, 67, 0.4);
+}
